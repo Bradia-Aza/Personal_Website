@@ -5,12 +5,11 @@ dates: Nov 2025 – Present
 outcome: Progressed from general annotation tasks to specialized machine learning, code, and multimodal projects.
 stack:
   - LLM evaluation
-  - RLHF
-  - preference data
-  - code review
-  - multimodal evaluation
-  - data annotation
-  - English and Persian (Farsi)
+  - RLHF preference data
+  - multimodal AI evaluation
+  - code evaluation
+  - machine learning problem design
+  - data annotation & quality assurance
 ---
 
 Freelance work on training and evaluating LLMs: writing machine learning problems and grading rubrics, ranking model-generated code, assessing image and audio outputs, and producing English and Persian evaluation data.

@@ -78,6 +78,8 @@ University of Isfahan — Isfahan, Iran — completed July 2022
 - Produce English and Persian (Farsi) evaluation data for multilingual model training.
 - Progressed from general annotation tasks to specialized machine learning, code, and multimodal projects.
 
+*Stack:* LLM evaluation, RLHF preference data, multimodal AI evaluation, code evaluation, machine learning problem design, data annotation & quality assurance
+
 ---
 
 ### 4.1 AI Researcher — University of Isfahan (Sep 2022 – Jul 2023)

@@ -292,7 +292,11 @@ export function getResearchEntries(): ResearchEntry[] {
     };
   });
 
-  const order = ["vit-vs-cnn-fire-detection", "ct-reconstruction"];
+  const order = [
+    "mercor-llm-training-evaluation",
+    "vit-vs-cnn-fire-detection",
+    "ct-reconstruction",
+  ];
   return entries.sort((a, b) => order.indexOf(a.slug) - order.indexOf(b.slug));
 }
 

@@ -7,7 +7,7 @@ import { getResearchEntries, getResearchInterest } from "@/app/lib/content";
 export const metadata: Metadata = {
   title: "Research",
   description:
-    "Bardia Azami's research work: a comparative ViT vs. CNN study for fire detection, and a deep-learning edge-preserving CT reconstruction pipeline.",
+    "Bardia Azami's experience and research: LLM training and evaluation at Mercor, a comparative ViT vs. CNN study for fire detection, and a deep-learning edge-preserving CT reconstruction pipeline.",
 };
 
 // Research — thesis-adjacent work and stated direction, per REPORT.md.

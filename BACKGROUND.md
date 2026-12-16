@@ -69,6 +69,17 @@ University of Isfahan — Isfahan, Iran — completed July 2022
 
 ## 4. Work experience
 
+### 4.0 Machine Learning Expert, LLM Training & Evaluation — Mercor (Freelance, Remote) (Nov 2025 – Present)
+
+- Develop expert-level machine learning problems, reference solutions, and grading rubrics to evaluate and improve LLM reasoning on machine learning topics.
+- Evaluate and rank model-generated code for correctness, efficiency, and readability, contributing preference data for RLHF-style training.
+- Assess image and audio model outputs against detailed evaluation criteria, identifying hallucinations, factual inaccuracies, and instruction-following failures.
+- Maintain data quality across annotation workflows through consistency checks, edge-case documentation, and reviewer feedback.
+- Produce English and Persian (Farsi) evaluation data for multilingual model training.
+- Progressed from general annotation tasks to specialized machine learning, code, and multimodal projects.
+
+---
+
 ### 4.1 AI Researcher — University of Isfahan (Sep 2022 – Jul 2023)
 
 **Project: Comparative deep learning analysis — ViT vs. CNNs for outdoor fire detection**
